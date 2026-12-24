@@ -1,0 +1,14 @@
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.csproj.AssemblyReference.cache
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.AssemblyInfoInputs.cache
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.AssemblyInfo.cs
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.csproj.CoreCompileInputs.cache
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.sourcelink.json
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\bin\x86\Debug\net48\App.config
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\bin\x86\Debug\net48\Omar.Backend.exe.config
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\bin\x86\Debug\net48\Omar.Backend.exe
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\bin\x86\Debug\net48\Omar.Backend.pdb
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\bin\x86\Debug\net48\System.Data.SQLite.dll
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Bac.1DB9D982.Up2Date
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.exe
+C:\Users\YOUSSIF\OneDrive\Desktop\Omar\backend\Omar.Backend\obj\x86\Debug\net48\Omar.Backend.pdb

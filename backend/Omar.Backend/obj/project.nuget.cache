@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "J4wDBsZkxGY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\YOUSSIF\\OneDrive\\Desktop\\Omar\\backend\\Omar.Backend\\Omar.Backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\YOUSSIF\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\YOUSSIF\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512",
+    "C:\\Users\\YOUSSIF\\.nuget\\packages\\stub.system.data.sqlite.core.netframework\\1.0.119\\stub.system.data.sqlite.core.netframework.1.0.119.nupkg.sha512",
+    "C:\\Users\\YOUSSIF\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
